@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="India Realty — Buy, Sell, Rent &amp; Invest in Verified Luxury Properties across Hyderabad and Top Indian Cities." />
+  <title>India Realty | Own Your Dream Home in India</title>
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
+  <!-- Google Fonts: Cormorant Garamond (Luxury Display Serif) & Plus Jakarta Sans (Clean Modern Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="India Realty Home">
+        <img src="images/logo.png" alt="India Realty Logo" class="brand-logo" width="46" height="46" />
+        <div class="brand-text">
+          <span class="brand-name">India Realty</span>
+          <span class="brand-tagline">Verified Luxury Estates</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#properties" class="nav-link">Properties</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+919848045678" class="phone-cta" aria-label="Call India Realty">
+          <span class="phone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </span>
+          <span class="phone-number">+91 98480 45678</span>
+        </a>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Toggle Navigation Menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker">
+          <span class="kicker-line"></span>
+          <span>RERA Certified &bull; Pan-India Portfolio</span>
+          <span class="kicker-line"></span>
+        </div>
+
+        <h1 class="hero-title">Own Your Dream Home in India</h1>
+        <p class="hero-subtitle">Buy &nbsp;|&nbsp; Sell &nbsp;|&nbsp; Rent &nbsp;|&nbsp; Invest in Verified Properties</p>
+
+        <!-- Search Box with Tabs -->
+        <div class="search-panel" role="search" aria-label="Property Search">
+          <div class="search-tabs" role="tablist" aria-label="Property Transaction Mode">
+            <button type="button" class="search-tab active" role="tab" aria-selected="true" data-mode="buy">Buy</button>
+            <button type="button" class="search-tab" role="tab" aria-selected="false" data-mode="rent">Rent</button>
+            <button type="button" class="search-tab" role="tab" aria-selected="false" data-mode="sell">Sell</button>
+            <button type="button" class="search-tab" role="tab" aria-selected="false" data-mode="invest">Invest</button>
+          </div>
+
+          <form class="search-form" id="propertySearchForm">
+            <div class="search-field">
+              <label for="searchCity">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Select City
+              </label>
+              <select id="searchCity" name="city">
+                <option value="all">All Cities</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Delhi NCR">Delhi NCR</option>
+              </select>
+            </div>
+
+            <div class="search-field">
+              <label for="searchType">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z" />
+                  <path d="M9 21V12h6v9" />
+                </svg>
+                Property Type
+              </label>
+              <select id="searchType" name="type">
+                <option value="all">All Property Types</option>
+                <option value="Apartments">Apartments</option>
+                <option value="Villas">Villas</option>
+                <option value="Plots / Land">Plots / Land</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Shops & Retail">Shops &amp; Retail</option>
+                <option value="Farm Houses">Farm Houses</option>
+              </select>
+            </div>
+
+            <div class="search-field">
+              <label for="searchBudget">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4.5 4.5 0 0 0 0-9" />
+                </svg>
+                Budget
+              </label>
+              <select id="searchBudget" name="budget">
+                <option value="all">Any Budget</option>
+                <option value="rent-under-40k">Under &#8377;40,000 / mo</option>
+                <option value="under-1cr">Under &#8377;1 Cr</option>
+                <option value="1cr-2cr">&#8377;1 Cr &ndash; &#8377;2 Cr</option>
+                <option value="above-2cr">Above &#8377;2 Cr</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-gold search-btn" id="searchSubmitBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <span id="searchBtnLabel">Search Properties</span>
+            </button>
+          </form>
+
+          <p class="search-mode-hint" id="searchModeHint">
+            Exploring verified homes available for purchase across India.
+          </p>
+        </div>
+
+        <!-- Trust Indicators -->
+        <div class="trust-strip" aria-label="Why Trust India Realty">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <span>Verified Listings</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </span>
+            <span>Expert Support</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                <line x1="7" y1="7" x2="7.01" y2="7" />
+              </svg>
+            </span>
+            <span>Best Deals</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
+                <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
+                <path d="M10 6h4M10 10h4M10 14h4M10 18h4" />
+              </svg>
+            </span>
+            <span>Top Indian Cities</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROPERTY CATEGORIES ==================== -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Curated Portfolio</span>
+          <h2 class="section-title">Explore Property Categories</h2>
+          <p class="section-desc">
+            Select a category to filter verified residential, land, and commercial listings curated by our local market specialists.
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <button type="button" class="category-card" data-category="Apartments" aria-pressed="false">
+            <img src="images/apartment.jpg" alt="Modern Indian luxury apartments" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-body">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2" />
+                  <path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01" />
+                </svg>
+              </span>
+              <span class="category-name">Apartments</span>
+              <span class="category-count" data-count-for="Apartments">View Listings &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Villas" aria-pressed="false">
+            <img src="images/villa.jpg" alt="Luxury gated community villa with swimming pool" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-body">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5Z" />
+                  <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6" />
+                </svg>
+              </span>
+              <span class="category-name">Villas</span>
+              <span class="category-count" data-count-for="Villas">View Listings &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Plots / Land" aria-pressed="false">
+            <img src="images/plots.jpg" alt="Open residential plots and land at golden hour" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-body">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+                  <line x1="9" y1="3" x2="9" y2="18" />
+                  <line x1="15" y1="6" x2="15" y2="21" />
+                </svg>
+              </span>
+              <span class="category-name">Plots / Land</span>
+              <span class="category-count" data-count-for="Plots / Land">View Listings &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Commercial" aria-pressed="false">
+            <img src="images/commercial.jpg" alt="Grade-A commercial glass office towers" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-body">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" />
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                </svg>
+              </span>
+              <span class="category-name">Commercial</span>
+              <span class="category-count" data-count-for="Commercial">View Listings &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Shops & Retail" aria-pressed="false">
+            <img src="images/retail.jpg" alt="Modern luxury shopping promenade and retail spaces" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-body">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9 5 4h14l2 5" />
+                  <path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" />
+                  <path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8" />
+                </svg>
+              </span>
+              <span class="category-name">Shops &amp; Retail</span>
+              <span class="category-count" data-count-for="Shops & Retail">View Listings &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Farm Houses" aria-pressed="false">
+            <img src="images/farmhouse.jpg" alt="Serene luxury farmhouse estate with lawn and pool" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-body">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22v-8" />
+                  <path d="M7 10a5 5 0 0 1 10 0c0 2.5-2 4.5-5 4.5S7 12.5 7 10Z" />
+                  <path d="M4 22h16" />
+                </svg>
+              </span>
+              <span class="category-name">Farm Houses</span>
+              <span class="category-count" data-count-for="Farm Houses">View Listings &rarr;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROPERTIES ==================== -->
+    <section class="section properties-section" id="properties">
+      <div class="container">
+        <div class="properties-topbar">
+          <div class="section-header">
+            <span class="section-eyebrow">Handpicked Selections</span>
+            <h2 class="section-title">Featured Properties</h2>
+            <p class="section-desc" id="resultsSummary">
+              Showing our 4 flagship verified residences and plots in Hyderabad.
+            </p>
+          </div>
+
+          <div class="properties-controls">
+            <button type="button" class="wishlist-filter-btn" id="wishlistFilterBtn" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+              Saved <span class="wishlist-count" id="wishlistCount">0</span>
+            </button>
+
+            <button type="button" class="btn btn-outline-emerald" id="resetFiltersBtn" hidden>
+              Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Active Filter Chips -->
+        <div class="active-filters" id="activeFilters" aria-live="polite"></div>
+
+        <!-- Dynamic Properties Grid -->
+        <div class="properties-grid" id="propertiesGrid"></div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </div>
+          <h3>No matching properties found</h3>
+          <p>Try adjusting your city, budget, or property category to explore more verified listings.</p>
+          <button type="button" class="btn btn-emerald" id="emptyResetBtn">Show Featured Properties</button>
+        </div>
+
+        <div class="section-footer-cta">
+          <button type="button" class="btn btn-emerald" id="viewAllBtn">
+            View All Properties
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SIGNATURE PROJECTS ==================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">New Launches &amp; Investments</span>
+          <h2 class="section-title">Signature Upcoming Projects</h2>
+          <p class="section-desc">
+            High-appreciation RERA-approved residential towers, commercial hubs, and weekend estates vetted for long-term value.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/projects.jpg" alt="Emerald Crown Residences high-rise project" loading="lazy" />
+              <span class="project-tag">Pre-Launch &bull; RERA Approved</span>
+            </div>
+            <div class="project-body">
+              <span class="project-location">Kokapet, Hyderabad</span>
+              <h3 class="project-title">Emerald Crown Residences</h3>
+              <p class="project-desc">3 &amp; 4 BHK sky-deck apartments with 45,000 sq.ft. clubhouse and lush podium gardens overlooking the Financial District.</p>
+              <div class="project-meta">
+                <div>
+                  <span class="meta-label">Starting From</span>
+                  <strong class="meta-value">&#8377;1.65 Cr*</strong>
+                </div>
+                <div>
+                  <span class="meta-label">Possession</span>
+                  <strong class="meta-value">Dec 2028</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline-emerald project-cta" data-open-property="p9">
+                Explore Project
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/commercial.jpg" alt="Aurum Business Tower Grade-A commercial hub" loading="lazy" />
+              <span class="project-tag">High Yield &bull; 8.5% Est. ROI</span>
+            </div>
+            <div class="project-body">
+              <span class="project-location">Gachibowli, Hyderabad</span>
+              <h3 class="project-title">Aurum Business Tower</h3>
+              <p class="project-desc">Grade-A LEED Gold commercial office suites and flagship showrooms engineered for global IT tenants and investors.</p>
+              <div class="project-meta">
+                <div>
+                  <span class="meta-label">Starting From</span>
+                  <strong class="meta-value">&#8377;2.40 Cr*</strong>
+                </div>
+                <div>
+                  <span class="meta-label">Handover</span>
+                  <strong class="meta-value">Mid 2027</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline-emerald project-cta" data-open-property="p6">
+                Explore Project
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/farmhouse.jpg" alt="Deccan Grove weekend farm estate" loading="lazy" />
+              <span class="project-tag">Limited Plots &bull; Ready Infra</span>
+            </div>
+            <div class="project-body">
+              <span class="project-location">Moinabad, Hyderabad</span>
+              <h3 class="project-title">Deccan Grove Estates</h3>
+              <p class="project-desc">Gated luxury farmhouse retreats with mature mango orchards, solar lighting, and a boutique wellness pavilion.</p>
+              <div class="project-meta">
+                <div>
+                  <span class="meta-label">Starting From</span>
+                  <strong class="meta-value">&#8377;2.10 Cr*</strong>
+                </div>
+                <div>
+                  <span class="meta-label">Plot Sizes</span>
+                  <strong class="meta-value">600+ sq.yds.</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline-emerald project-cta" data-open-property="p8">
+                Explore Project
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT INDIA REALTY ==================== -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-frame-accent" aria-hidden="true"></div>
+          <img src="images/villa.jpg" alt="Luxury contemporary villa represented by India Realty" class="about-image" loading="lazy" />
+          <div class="about-floating-badge">
+            <span class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <div>
+              <strong>RERA Verified Advisors</strong>
+              <span>Trusted Since 2016</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">Our Heritage &amp; Promise</span>
+          <h2 class="section-title">About India Realty</h2>
+          <p class="about-text">
+            India Realty is a premier real estate advisory dedicated to connecting discerning families, NRIs, and investors with thoroughly verified residential and commercial properties across India&rsquo;s fastest-growing corridors.
+          </p>
+          <p class="about-text">
+            Headquartered in Hyderabad, our specialists combine transparent title due diligence, data-backed market valuation, and personalized white-glove guidance—so every milestone from property discovery to key handover feels effortless.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <strong class="stat-value">5,000+</strong>
+              <span class="stat-label">Properties Listed</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">2,000+</strong>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">10+</strong>
+              <span class="stat-label">Indian Cities</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">100%</strong>
+              <span class="stat-label">Verified Properties</span>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <a href="#contact" class="btn btn-emerald">Speak With an Advisor</a>
+            <a href="#services" class="text-link-gold">Discover Our Services &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OUR SERVICES ==================== -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">End-to-End Expertise</span>
+          <h2 class="section-title">Our Services</h2>
+          <p class="section-desc">
+            Whether you are purchasing your first apartment, leasing executive offices, or building an investment portfolio, we guide every step.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5Z" />
+                <path d="M9 21V12h6v9" />
+              </svg>
+            </div>
+            <h3 class="service-title">Buy a Property</h3>
+            <p class="service-desc">
+              Access RERA-checked apartments, gated villas, and clear-title plots with guided site visits, negotiation, and home loan support.
+            </p>
+            <button type="button" class="service-link" data-service-mode="buy">
+              Browse Homes <span>&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                <line x1="7" y1="7" x2="7.01" y2="7" />
+              </svg>
+            </div>
+            <h3 class="service-title">Sell a Property</h3>
+            <p class="service-desc">
+              Unlock true market value through professional property valuation, architectural staging advice, and targeted qualified buyer reach.
+            </p>
+            <button type="button" class="service-link" data-service-mode="sell">
+              Request Valuation <span>&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="7.5" cy="15.5" r="5.5" />
+                <path d="m21 2-9.6 9.6" />
+                <path d="m15.5 7.5 3 3L22 7l-3-3" />
+              </svg>
+            </div>
+            <h3 class="service-title">Rent a Property</h3>
+            <p class="service-desc">
+              Move-in ready residences and executive leases near IT corridors with thorough tenant screening and transparent rental agreements.
+            </p>
+            <button type="button" class="service-link" data-service-mode="rent">
+              Explore Rentals <span>&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                <polyline points="16 7 22 7 22 13" />
+              </svg>
+            </div>
+            <h3 class="service-title">Invest in Projects</h3>
+            <p class="service-desc">
+              Capitalize on high-growth corridors, pre-launch towers, and Grade-A commercial assets offering strong rental yields and appreciation.
+            </p>
+            <button type="button" class="service-link" data-service-mode="invest">
+              View Opportunities <span>&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="testimonials-pattern" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header center light">
+          <span class="section-eyebrow gold">Client Voices</span>
+          <h2 class="section-title">Stories From Happy Homeowners</h2>
+          <p class="section-desc">
+            Over 2,000 families and investors rely on India Realty for transparent advice and memorable property journeys.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="Rated 5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <blockquote class="testimonial-quote">
+              &ldquo;Buying our first 3 BHK villa in Kompally felt completely stress-free. India Realty handled every document check, site visit, and negotiation with remarkable honesty and warmth.&rdquo;
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="images/client-1.jpg" alt="Portrait of Rohan Reddy" loading="lazy" />
+              <div>
+                <strong>Rohan Reddy</strong>
+                <span>Villa Owner &bull; Kompally, Hyderabad</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="Rated 5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <blockquote class="testimonial-quote">
+              &ldquo;Within four days of contacting India Realty, I toured three spotless apartments near Hitech City and signed a transparent lease. Their attention to detail is truly unmatched.&rdquo;
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="images/client-2.jpg" alt="Portrait of Ananya Sharma" loading="lazy" />
+              <div>
+                <strong>Ananya Sharma</strong>
+                <span>Product Lead &bull; Hitech City, Hyderabad</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="Rated 5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <blockquote class="testimonial-quote">
+              &ldquo;As an investor seeking clear-title land near Shamshabad, their research reports and verified legal paperwork gave me total confidence before committing. Easily the best team I have worked with.&rdquo;
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="images/client-3.jpg" alt="Portrait of David Fernandez" loading="lazy" />
+              <div>
+                <strong>David Fernandez</strong>
+                <span>Property Investor &bull; Bengaluru &amp; Hyderabad</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left: Contact Info -->
+          <div class="contact-info">
+            <span class="section-eyebrow">Personalized Consultation</span>
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="contact-intro">
+              Planning to buy, sell, rent, or invest? Connect with our senior property advisors for curated recommendations tailored to your goals.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Call Us Directly</span>
+                  <a href="tel:+919848045678">+91 98480 45678</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email Address</span>
+                  <a href="mailto:hello@indiarealty.in">hello@indiarealty.in</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Corporate Office</span>
+                  <address>Road No. 12, Banjara Hills, Hyderabad, Telangana, India &ndash; 500034</address>
+                </div>
+              </li>
+            </ul>
+
+            <p class="office-hours">
+              <strong>Advisory Hours:</strong> Mon &ndash; Sun, 9:30 AM &ndash; 7:30 PM IST
+            </p>
+          </div>
+
+          <!-- Middle: Enquiry Form -->
+          <div class="contact-form-card">
+            <h3 class="form-card-title">Send an Enquiry</h3>
+            <p class="form-card-subtitle">Our specialist responds within 2 business hours.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="fullName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Rajesh Kumar" autocomplete="name" required />
+                <span class="field-error" id="fullNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="e.g. rajesh@email.com" autocomplete="email" required />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98480 12345" autocomplete="tel" required />
+                <span class="field-error" id="phoneError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your preferred location, budget, or property requirement..." required></textarea>
+                <span class="field-error" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full">
+                Send Inquiry
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                <div>
+                  <strong>Inquiry Submitted Successfully!</strong>
+                  <p>Thank you for reaching out to India Realty. Our senior advisor will contact you shortly.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Charminar Landmark Visual -->
+          <div class="contact-landmark">
+            <div class="landmark-card">
+              <img src="images/charminar.jpg" alt="Iconic Charminar monument in Hyderabad, Telangana" loading="lazy" />
+              <div class="landmark-overlay"></div>
+              <div class="landmark-caption">
+                <span class="landmark-tag">Hyderabad Headquarters</span>
+                <h3>Rooted in India&rsquo;s Most Iconic Heritage City</h3>
+                <p>Serving Hyderabad, Bengaluru, Mumbai, Pune, Chennai &amp; Delhi NCR.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand footer-brand-link">
+            <img src="images/logo.png" alt="India Realty Logo" class="brand-logo" width="48" height="48" />
+            <div class="brand-text">
+              <span class="brand-name light">India Realty</span>
+              <span class="brand-tagline gold">Verified Luxury Estates</span>
+            </div>
+          </a>
+          <p class="footer-about">
+            Connecting families and investors with verified apartments, gated villas, clear-title plots, and landmark commercial developments across India.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#contact" aria-label="Facebook" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#contact" aria-label="Instagram" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#contact" aria-label="LinkedIn" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="#contact" aria-label="YouTube" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48l5.75 3.27-5.75 3.27z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#properties">Featured Properties</a></li>
+            <li><a href="#projects">Signature Projects</a></li>
+            <li><a href="#categories">Property Categories</a></li>
+            <li><a href="#services">Our Services</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>About India Realty</h4>
+          <ul>
+            <li><a href="#about">Company Overview</a></li>
+            <li><a href="#testimonials">Client Testimonials</a></li>
+            <li><a href="#contact">Contact Advisors</a></li>
+            <li><button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-legal="terms">Terms &amp; Conditions</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Markets</h4>
+          <ul>
+            <li><button type="button" class="footer-link-btn" data-city-jump="Hyderabad">Hyderabad</button></li>
+            <li><button type="button" class="footer-link-btn" data-city-jump="Bengaluru">Bengaluru</button></li>
+            <li><button type="button" class="footer-link-btn" data-city-jump="Mumbai">Mumbai</button></li>
+            <li><button type="button" class="footer-link-btn" data-city-jump="Pune">Pune</button></li>
+            <li><button type="button" class="footer-link-btn" data-city-jump="Chennai">Chennai</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 India Realty. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy</button>
+          <span aria-hidden="true">&bull;</span>
+          <button type="button" class="footer-link-btn" data-legal="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROPERTY DETAILS MODAL ==================== -->
+  <div class="modal-backdrop" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ==================== LEGAL INFO MODAL ==================== -->
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" hidden>
+    <div class="modal-dialog modal-dialog-sm">
+      <button type="button" class="modal-close" id="legalModalCloseBtn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="legal-modal-body" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING SOCIAL MEDIA & SCROLL TOP ==================== -->
+  <div class="floating-social-wrap" aria-label="Quick Social Links">
+    <a
+      href="https://wa.me/919848045678?text=Hello%20India%20Realty%2C%20I%20am%20interested%20in%20your%20verified%20properties."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-social-btn float-whatsapp"
+      aria-label="Chat on WhatsApp"
+      data-tooltip="WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.31-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.15.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+      </svg>
+    </a>
+
+    <a
+      href="https://www.facebook.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-social-btn float-facebook"
+      aria-label="Follow us on Facebook"
+      data-tooltip="Facebook"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+      </svg>
+    </a>
+
+    <a
+      href="https://www.instagram.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-social-btn float-instagram"
+      aria-label="Follow us on Instagram"
+      data-tooltip="Instagram"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+      </svg>
+    </a>
+
+    <a
+      href="https://www.linkedin.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-social-btn float-linkedin"
+      aria-label="Connect on LinkedIn"
+      data-tooltip="LinkedIn"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.07 8.22C14.27 8.22 13.36 9.21 12.88 9.93V8.5H9.5C9.54 9.48 9.5 19.5 9.5 19.5H12.88V13.36C12.88 13.02 12.91 12.69 13.01 12.45C13.28 11.78 13.89 11.09 14.92 11.09C16.27 11.09 16.82 12.12 16.82 13.62V19.5H20.2L20.44 13.02Z" />
+      </svg>
+    </a>
+
+    <a
+      href="https://www.youtube.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-social-btn float-youtube"
+      aria-label="Watch us on YouTube"
+      data-tooltip="YouTube"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M21.58 7.19a2.51 2.51 0 0 0-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42a2.51 2.51 0 0 0-1.77 1.77A26.1 26.1 0 0 0 2 12a26.1 26.1 0 0 0 .42 4.81 2.51 2.51 0 0 0 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42a2.51 2.51 0 0 0 1.77-1.77A26.1 26.1 0 0 0 22 12a26.1 26.1 0 0 0-.42-4.81zM10 15V9l5.2 3L10 15z" />
+      </svg>
+    </a>
+
+    <button
+      type="button"
+      class="scroll-top-diamond"
+      id="scrollTopBtn"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
